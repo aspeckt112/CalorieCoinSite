@@ -2,257 +2,282 @@
 <html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1b2340" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eaf4fb" />
     <meta
       name="description"
-      content="Calorie Coin makes daily calorie budgeting simple, with quick food and exercise logging and your log kept on your iPhone."
+      content="One clear calorie budget for the day. No ads. No tracking. No account."
     />
-    <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Calorie Coin — Simple calorie budgeting" />
+    <meta property="og:title" content="Calorie Coin — Calorie budgeting. Without the noise." />
     <meta
       property="og:description"
-      content="Set a daily target, log food and exercise, and see your remaining calorie budget at a glance."
+      content="One clear calorie budget for the day. No ads. No tracking. No account."
     />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Calorie Coin — Simple calorie budgeting" />
+    <meta name="twitter:title" content="Calorie Coin — Calorie budgeting. Without the noise." />
     <meta
       name="twitter:description"
-      content="Set a daily target, log food and exercise, and see your remaining calorie budget at a glance."
+      content="One clear calorie budget for the day. No ads. No tracking. No account."
     />
+    <link rel="canonical" href="https://caloriecoin.app/" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="stylesheet" href="site.css" />
-    <title>Calorie Coin — Simple calorie budgeting</title>
+    <title>Calorie Coin — Calorie budgeting. Without the noise.</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="./" aria-label="Calorie Coin home">
+          <img src="images/coin.svg" alt="" width="36" height="36" />
+          <span>Calorie Coin</span>
+        </a>
+        <nav class="site-nav desktop-nav" aria-label="Main navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#premium">Free &amp; Premium</a>
+          <a href="#support">Support</a>
+          <a class="nav-download" href="https://apps.apple.com/app/id6808174394">Get the app</a>
+        </nav>
+        <details class="mobile-menu">
+          <summary class="menu-toggle">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            Menu
+          </summary>
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="#how-it-works">How it works</a>
+            <a href="#premium">Free &amp; Premium</a>
+            <a href="#support">Support</a>
+            <a class="nav-download" href="https://apps.apple.com/app/id6808174394">Get the app</a>
+          </nav>
+        </details>
+      </div>
+    </header>
 
     <main id="main-content">
       <section class="hero" id="overview" aria-labelledby="hero-title">
         <div class="shell hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Your day, in balance</p>
-            <h1 id="hero-title">A simpler way to keep track of your day.</h1>
+            <h1 id="hero-title">Calorie budgeting. Without the noise.</h1>
             <p class="hero-lede">
-              Choose a daily target, log food and exercise, and always know how many calories remain in your budget.
+              One clear calorie budget for the day. No ads. No tracking. No account. Respects both your time and your privacy - shocking, isn't it?
             </p>
-            <p class="maker-note">Built by an independent developer, with no corporate backing.</p>
-            <a class="button app-store-link" href="https://apps.apple.com" hidden>
-              Download on the App Store
-              <span aria-hidden="true">→</span>
-            </a>
-            <p class="compatibility">Made for iPhone with iOS 26 or later.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://apps.apple.com/app/id6808174394">
+                Download on the App Store <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="#how-it-works">Take a peek <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="small-note">Made for iPhone · Requires iOS 26 or later</p>
           </div>
 
-          <figure class="hero-visual">
-            <div class="phone-frame phone-frame-hero">
+          <figure class="phone-figure hero-figure">
+            <div class="phone-frame">
               <img
-                src="images/screenshots/today-budget.png"
-                alt="Calorie Coin Today screen showing 920 calories remaining after breakfast, lunch and a snack"
-                width="1320"
-                height="2868"
-                loading="eager"
+                src="images/screenshots/today-budget.jpg"
+                alt="Calorie Coin Today screen with its gold coin and 450 calories remaining from a 2,000 calorie budget"
+                width="804"
+                height="1748"
                 fetchpriority="high"
               />
             </div>
+            <figcaption class="screen-caption">
+              The more of your daily budget you use, the more the coin tarnishes.
+            </figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="section-directory shell" aria-labelledby="sections-title">
-        <h2 id="sections-title">Explore Calorie Coin</h2>
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#intro">A clear daily number</a></li>
-          <li><a href="#how-it-works">How it works</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#premium">Free &amp; Premium</a></li>
-          <li><a href="#support">Support</a></li>
-          <li><a href="#closing">Get started</a></li>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-        </ul>
+      <section class="section story-section dark-divider" id="how-it-works" aria-labelledby="story-title">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="eyebrow">Quick start</p>
+            <h2 id="story-title">If you don't do this, there's not much point using the app really...</h2>
+          </div>
+
+          <ol class="story-grid" role="list">
+            <li class="story-step story-step-start">
+              <div class="story-copy">
+                <span class="step-number">Step 1</span>
+                <h3>Tap the gold coin</h3>
+                <p>Tap the gold coin to start logging food - or drag it for a bit of whimsy if you don't have anything better to do.</p>
+              </div>
+              <img
+                class="story-coin"
+                src="images/screenshots/gold-coin.jpg"
+                alt="Close-up of the app’s gold coin with a flame in the centre"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+            </li>
+            <li class="story-step">
+              <div class="story-copy">
+                <span class="step-number">Step 2</span>
+                <h3>Log a meal</h3>
+                <p>Pick a meal category, enter the calories, then tap the <strong>+</strong> button at the top right
+                  to save it.<br />
+                  <em>We could make you use your camera and waste your time and data allowance, but that seems needlessly complicated.</em></p>
+              </div>
+              <figure class="phone-figure">
+                <div class="phone-frame phone-frame-small">
+                  <img
+                    src="images/screenshots/log-food.jpg"
+                    alt="Calorie Coin food logger with Dinner selected and 480 calories entered"
+                    width="804"
+                    height="1748"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption class="screen-caption">Dinner entered: 480 kcal</figcaption>
+              </figure>
+            </li>
+
+            <li class="story-step">
+              <div class="story-copy">
+                <span class="step-number">Step 3</span>
+                <h3>Swipe between days</h3>
+                <p>Swipe back and forth on the page to change days. Tap the date to jump to a specific day.<br />
+                  <em>Or, swipe the coin directly for a bit of fun.</em></p>
+              </div>
+              <figure class="phone-figure">
+                <div class="phone-frame phone-frame-small">
+                  <img
+                    src="images/screenshots/today-budget.jpg"
+                    alt="Main budget screen with the Today date control above the coin"
+                    width="804"
+                    height="1748"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption class="screen-caption swipe-cue">
+                  <span><span aria-hidden="true">→</span> Right: earlier</span>
+                  <span><span aria-hidden="true">←</span> Left: toward today</span>
+                </figcaption>
+              </figure>
+            </li>
+
+          </ol>
+        </div>
       </section>
 
-      <section class="intro" id="intro" aria-labelledby="intro-title">
-        <div class="shell narrow">
-          <p class="eyebrow">A clear daily number</p>
-          <h2 id="intro-title">Calorie tracking without the clutter</h2>
-          <p>
-            Calorie Coin starts with the target you set. Food reduces what is available; exercise adds to it. Your
-            remaining budget updates as you log, keeping the day easy to understand.
+      <section class="features-section" aria-labelledby="features-title">
+        <div class="shell">
+          <div class="section-heading section-heading-centered">
+            <p class="eyebrow">The useful bits</p>
+            <h2 id="features-title">Calorie counting - made simple</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-mark mark-blue" aria-hidden="true">◉</span>
+              <h3>Your budget at a glance</h3>
+              <p>See your daily target, what you’ve logged, and how many calories you have left.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-mark mark-gold" aria-hidden="true">↗</span>
+              <h3>Logging without the faff</h3>
+              <p>Pick a meal category, enter the calories, and get on with your day.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-mark mark-lilac" aria-hidden="true">♡</span>
+              <h3>On your iPhone</h3>
+              <p>No Calorie Coin account. No syncing to our servers. Your entries are stored on your iPhone.</p>
+            </article>
+          </div>
+          <p class="health-note">
+            <span aria-hidden="true">✳</span>
+            <strong>Apple Health is optional.</strong> If you connect it, Calorie Coin can read your active
+            calories, and add logged meals to Apple Health.
           </p>
         </div>
       </section>
 
-      <section class="usage-story" id="how-it-works" aria-labelledby="usage-title">
-        <div class="shell">
-          <div class="section-heading usage-heading">
-            <p class="eyebrow">From plan to plate</p>
-            <h2 id="usage-title">How it works</h2>
-            <p>One clear number follows every meal, so you always know where the day stands.</p>
-          </div>
-
-          <div class="usage-static">
-            <article class="usage-static-step">
-              <div class="usage-copy">
-                <span class="usage-number" aria-hidden="true">01</span>
-                <h3>Start with one clear budget</h3>
-                <p>Today shows what remains after breakfast, lunch and a snack.</p>
-              </div>
-              <div class="phone-frame">
-                <img
-                  src="images/screenshots/today-budget.png"
-                  alt="Today screen showing breakfast, lunch and a snack with 920 calories remaining"
-                  width="1320"
-                  height="2868"
-                  loading="lazy"
-                />
-              </div>
-            </article>
-            <article class="usage-static-step">
-              <div class="usage-copy">
-                <span class="usage-number" aria-hidden="true">02</span>
-                <h3>Log food in a few taps</h3>
-                <p>Choose Dinner, enter 480 calories and log it.</p>
-              </div>
-              <div class="phone-frame">
-                <img
-                  src="images/screenshots/log-food.png"
-                  alt="Log Food screen with Dinner selected and 480 calories entered"
-                  width="1320"
-                  height="2868"
-                  loading="lazy"
-                />
-              </div>
-            </article>
-            <article class="usage-static-step">
-              <div class="usage-copy">
-                <span class="usage-number" aria-hidden="true">03</span>
-                <h3>See the result instantly</h3>
-                <p>The remaining budget and daily history update together.</p>
-              </div>
-              <div class="phone-frame">
-                <img
-                  src="images/screenshots/daily-history.png"
-                  alt="Daily history showing Dinner logged and 440 calories remaining"
-                  width="1320"
-                  height="2868"
-                  loading="lazy"
-                />
-              </div>
-            </article>
-          </div>
-
-        </div>
-      </section>
-
-      <section class="features" id="features" aria-labelledby="features-title">
+      <section class="premium-section section" id="premium" aria-labelledby="premium-title">
         <div class="shell">
           <div class="section-heading">
-            <p class="eyebrow">Gets out of your day</p>
-            <h2 id="features-title">The essentials, all in one place</h2>
+            <p class="eyebrow">Room to make it yours</p>
+            <h2 id="premium-title">Free for everyone, forever. Add a little extra if you like.</h2>
+            <p>Calorie Coin is ad-free for everyone. Premium is there for when you want a few extra conveniences.</p>
           </div>
-          <div class="feature-grid">
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">01</div>
-              <h3>Your budget at a glance</h3>
-              <p>See your target, food, exercise and remaining calories together in one clear daily view.</p>
-            </article>
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">02</div>
-              <h3>Quick, simple logging</h3>
-              <p>Add food or exercise in a few taps, then get straight back to your day.</p>
-            </article>
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">03</div>
-              <h3>Your data is yours</h3>
-              <p>
-                Your log stays on your device. Optional Apple Health integration can import
-                workouts and export new meals when you choose.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
 
-      <section class="premium" id="premium" aria-labelledby="premium-title">
-        <div class="shell">
-          <div class="section-heading premium-heading">
-            <p class="eyebrow">Choose what works for you</p>
-            <h2 id="premium-title">Start free. Make it yours later.</h2>
-            <p>Keep track of your day for free, with an optional upgrade when you want a little more convenience.</p>
-          </div>
-          <div class="premium-options">
-            <article class="premium-card free-card">
-              <p class="premium-label">Free</p>
-              <h3>Everything you need to begin</h3>
-              <p>Set your target, log food and exercise, and see what’s left in your budget.</p>
-              <p class="premium-note">The free app includes adverts.</p>
-            </article>
-            <article class="premium-card premium-upgrade-card">
-              <p class="premium-label">Premium</p>
-              <h3>Your usual meals, ready when you are</h3>
-              <p>Get everything in Free, plus:</p>
+          <div class="plans-grid">
+            <article class="plan-card free-plan">
+              <div class="plan-heading">
+                <span class="plan-tag">Free</span>
+                <span class="plan-doodle" aria-hidden="true">☀</span>
+              </div>
+              <h3>Everything you need to get started</h3>
               <ul>
-                <li>Save custom meals to log them again in a tap.</li>
-                <li>Enjoy the app without adverts.</li>
+                <li>Set a daily calorie target</li>
+                <li>Log food</li>
+                <li>See your remaining budget</li>
+                <li>Connect Apple Health if you choose</li>
               </ul>
-              <p class="premium-price">
-                Just <strong>£1/month</strong> or <strong>£10/year</strong> in the UK.
-                <span>Prices vary by region.</span>
+              <p class="plan-footnote">All the basics, no adverts, no tracking.</p>
+            </article>
+
+            <article class="plan-card premium-plan">
+              <div class="plan-heading">
+                <span class="plan-tag plan-tag-premium">Premium</span>
+                <span class="premium-sparkle" aria-hidden="true">✦</span>
+              </div>
+              <h3>Extra conveniences for your day</h3>
+              <ul>
+                <li>Save custom meals</li>
+                <li>Use the <strong>Today Calories widget</strong> on your Home Screen</li>
+              </ul>
+
+              <div class="widget-preview" role="img" aria-label="Illustration of the Premium Today Calories widget">
+                <p class="widget-today"><span aria-hidden="true">◎</span> Today <span class="widget-premium-label">PREMIUM</span></p>
+                <div class="widget-stats">
+                  <div><strong>450</strong><span>Remaining</span></div>
+                  <div><strong>1,550</strong><span>Food logged</span></div>
+                </div>
+              </div>
+              <p class="widget-caption">Illustrative widget preview. <strong>Today Calories is included with Premium.</strong></p>
+              <div class="subscription-note">
+                <p>Choose monthly or yearly in the app.</p>
+                <p>Your local App Store price is shown before you subscribe.</p>
+              </div>
+              <p class="family-note">
+                Eligible subscriptions can be shared with family through Apple Family Sharing when it’s enabled for
+                that plan. It shares Premium access, not anyone’s food log or Health data.
               </p>
             </article>
           </div>
+          <p class="plan-disclaimer">Subscriptions are managed by Apple. You can review or cancel them in your Apple account settings.</p>
         </div>
       </section>
 
-      <section class="support-main" id="support" aria-labelledby="support-title">
-        <div class="support-section">
-          <div class="shell support-content">
-            <p class="eyebrow">We’re here to help</p>
-            <h2 id="support-title">Support</h2>
-            <p class="support-lede">
-              Have a question or need help with Calorie Coin? Send us an email and we’ll be happy to help.
-            </p>
-            <a class="support-email" href="mailto:hello@caloriecoin.app">
-              <span>Email Calorie Coin</span>
-              <strong>hello@caloriecoin.app</strong>
-            </a>
+      <section class="support-section" id="support" aria-labelledby="support-title">
+        <div class="shell support-card">
+          <div class="support-coin" aria-hidden="true">
+            <img src="images/coin.svg" alt="" width="56" height="56" />
           </div>
-        </div>
-      </section>
-
-      <section class="closing" id="closing" aria-labelledby="closing-title">
-        <div class="shell narrow">
-          <img src="images/coin.svg" alt="" width="84" height="84" />
-          <h2 id="closing-title">Make today’s budget simple.</h2>
-          <p>Start tracking food, exercise and what remains with Calorie Coin.</p>
-          <a class="button button-light app-store-link" href="https://apps.apple.com" hidden>
-            Download on the App Store
-            <span aria-hidden="true">→</span>
-          </a>
-          <p class="compatibility compatibility-light">For iPhone with iOS 26 or later.</p>
+          <div>
+            <p class="eyebrow">An actual human on the other end *</p>
+            <h2 id="support-title">Questions? We’re listening.</h2>
+            <p>Need a hand, found a bug, or just want to say hello?</p>
+            <a class="support-link" href="mailto:hello@caloriecoin.app">hello@caloriecoin.app <span aria-hidden="true">↗</span></a>
+            <p class="small-note">*Warning, human might be over or under caffeinated.</p>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="shell footer-grid">
-        <div>
-          <a class="brand footer-brand" href="./" aria-label="Calorie Coin home">
-            <img src="images/coin.svg" alt="" width="32" height="32" />
-            <span>Calorie Coin</span>
-          </a>
-          <p class="disclaimer">
-            For personal tracking, not medical advice. Calorie and workout figures are estimates. Ask a qualified
-            healthcare professional if you need guidance about diet or exercise.
-          </p>
-        </div>
+    <footer class="site-footer dark-divider">
+      <div class="shell footer-row">
+        <a class="brand footer-brand" href="./">
+          <img src="images/coin.svg" alt="" width="30" height="30" />
+          <span>Calorie Coin</span>
+        </a>
+        <p>For personal tracking, not medical advice. Calorie and workout figures are estimates.</p>
+        <a href="privacy.html">Privacy policy</a>
       </div>
     </footer>
-
-    <script src="site.js" defer></script>
   </body>
 </html>
